@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T14:39:39.470Z",
+ "updatedAt": "2026-11-28T14:41:41.730Z",
  "server": {
   "online": false,
   "players": 0,
@@ -48,6 +48,24 @@
  "negocios": {
   "reporting": false,
   "items": [
+   {
+    "label": "LTD Sandy",
+    "kind": "tienda",
+    "open": false,
+    "count": 0
+   },
+   {
+    "label": "REDLINE Performance",
+    "kind": "taller",
+    "open": false,
+    "count": 0
+   },
+   {
+    "label": "LTD Grove Street",
+    "kind": "tienda",
+    "open": false,
+    "count": 0
+   },
    {
     "label": "Cafe Day",
     "kind": "restaurante",
@@ -109,8 +127,20 @@
     "count": 0
    },
    {
+    "label": "EAST CUSTOM",
+    "kind": "taller",
+    "open": false,
+    "count": 0
+   },
+   {
     "label": "Las Cuadras Bar",
     "kind": "restaurante",
+    "open": false,
+    "count": 0
+   },
+   {
+    "label": "Los Santos Custom",
+    "kind": "taller",
     "open": false,
     "count": 0
    },
@@ -123,6 +153,12 @@
    {
     "label": "Paradise Club",
     "kind": "restaurante",
+    "open": false,
+    "count": 0
+   },
+   {
+    "label": "PISTOP",
+    "kind": "taller",
     "open": false,
     "count": 0
    },
@@ -152,7 +188,18 @@
    }
   ]
  },
- "bandas": null,
+ "bandas": [
+  {
+   "label": "14K",
+   "color": "#e5484d",
+   "members": 0
+  },
+  {
+   "label": "donpepitos",
+   "color": "#a3e635",
+   "members": 0
+  }
+ ],
  "kick": {
   "channel": "thepelusa",
   "live": false,
