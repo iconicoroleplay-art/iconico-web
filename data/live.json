@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-11-28T17:23:39.933Z",
+ "updatedAt": "2026-11-28T17:27:40.083Z",
  "server": {
-  "online": false,
+  "online": true,
   "players": 0,
-  "max": 0
+  "max": 4
  },
  "discord": {
   "members": 12
@@ -46,7 +46,7 @@
   }
  ],
  "negocios": {
-  "reporting": false,
+  "reporting": true,
   "items": [
    {
     "label": "LTD Sandy",
