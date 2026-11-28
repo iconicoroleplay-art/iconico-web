@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T17:17:39.917Z",
+ "updatedAt": "2026-11-28T17:23:39.933Z",
  "server": {
   "online": false,
   "players": 0,
@@ -46,13 +46,13 @@
   }
  ],
  "negocios": {
-  "reporting": true,
+  "reporting": false,
   "items": [
    {
     "label": "LTD Sandy",
     "kind": "tienda",
-    "open": true,
-    "count": 1
+    "open": false,
+    "count": 0
    },
    {
     "label": "REDLINE Performance",
