@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T21:35:48.576Z",
+ "updatedAt": "2026-11-28T21:36:27.479Z",
  "server": {
   "online": true,
   "players": 0,
@@ -46,7 +46,7 @@
   }
  ],
  "negocios": {
-  "reporting": false,
+  "reporting": true,
   "items": [
    {
     "label": "LTD Sandy",
