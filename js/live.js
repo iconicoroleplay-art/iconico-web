@@ -7,7 +7,7 @@
   const cfg = window.ICONICO;
   const $ = (id) => document.getElementById(id);
   const KINDS = cfg.negocios || {};
-  const WHERE = { ciudad: 'En la ciudad', voz: 'En Discord', off: 'Desconectado' };
+  const WHERE = { servicio: 'En servicio', ciudad: 'En la ciudad', voz: 'En Discord', off: 'Desconectado' };
   let kickShown = false;
   let lastRaw = '';
   let lastData = null;
@@ -100,7 +100,7 @@
         <span><span class="s-name">${App.esc(s.name)}</span><span class="s-rank" style="${s.color ? `color:${App.esc(s.color)}` : ''}">${App.esc(s.rank)}</span></span>
         <span class="s-where">${WHERE[s.status] || ''}</span>
       </li>`).join('');
-    return list.filter((s) => s.status !== 'off').length;
+    return list.filter((s) => s.status === 'servicio').length;
   }
 
   function bandas(list) {
@@ -118,7 +118,7 @@
     const s = d.server || {};
     if (s.online) items.push(`🟢 <b>${s.players}</b> ciudadanos en la calle`);
     (d.negocios?.items || []).filter((i) => i.open).forEach((i) => items.push(`${KINDS[i.kind]?.icon || '🏪'} <b>${App.esc(i.label)}</b> está abierto`));
-    if (staffCount) items.push(`🛡️ <b>${staffCount}</b> del staff activos`);
+    if (staffCount) items.push(`🛡️ <b>${staffCount}</b> del staff en servicio`);
     if (d.kick?.live) items.push(`🔴 <b>${App.esc(cfg.kickChannel)}</b> está en vivo en Kick`);
     if (d.discord?.members) items.push(`💎 <b>${Number(d.discord.members).toLocaleString('es-AR')}</b> en la comunidad`);
     if (!openCount) items.push('🍔 Los negocios abren cuando sus empleados entran en servicio');
@@ -153,7 +153,9 @@
     const stale = !d.updatedAt || Date.now() - new Date(d.updatedAt).getTime() > cfg.live.staleMin * 60000;
     hero(d, stale);
     const openCount = negocios(d.negocios);
-    const staffCount = staff(d.staff);
+    const listed = staff(d.staff);
+    // Staff activo = admins en servicio en la ciudad (/servicio). Si el bot todavía no manda el dato, se usa la lista.
+    const staffCount = typeof d.staffEnServicio === 'number' ? d.staffEnServicio : listed;
     bandas(d.bandas);
     countTo($('statPlayers'), d.server?.online ? d.server.players : 0);
     countTo($('statOpen'), openCount);
