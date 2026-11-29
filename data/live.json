@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-11-29T05:08:58.248Z",
+ "updatedAt": "2026-11-29T05:18:58.215Z",
  "server": {
   "online": true,
-  "players": 2,
+  "players": 1,
   "max": 8
  },
  "discord": {
@@ -58,7 +58,7 @@
     "label": "REDLINE Performance",
     "kind": "taller",
     "open": true,
-    "count": 2
+    "count": 1
    },
    {
     "label": "LTD Grove Street",
