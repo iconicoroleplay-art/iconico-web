@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-01T02:04:39.522Z",
+ "updatedAt": "2026-12-01T02:08:39.522Z",
  "server": {
   "online": true,
-  "players": 0,
+  "players": 1,
   "max": 8
  },
  "staffEnServicio": 0,
