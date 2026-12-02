@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T05:44:41.129Z",
+ "updatedAt": "2026-12-02T05:46:41.401Z",
  "server": {
   "online": true,
   "players": 1,
@@ -64,8 +64,8 @@
    {
     "label": "LTD Grove Street",
     "kind": "tienda",
-    "open": false,
-    "count": 0
+    "open": true,
+    "count": 1
    },
    {
     "label": "Cafe Day",
