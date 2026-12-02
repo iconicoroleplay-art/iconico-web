@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T19:32:42.011Z",
+ "updatedAt": "2026-12-02T19:40:49.828Z",
  "server": {
   "online": true,
   "players": 0,
@@ -201,10 +201,5 @@
    "members": 0
   }
  ],
- "kick": {
-  "channel": "thepelusa",
-  "live": false,
-  "title": null,
-  "viewers": 0
- }
+ "kick": null
 }
