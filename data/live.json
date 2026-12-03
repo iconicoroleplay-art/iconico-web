@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T01:54:42.548Z",
+ "updatedAt": "2026-12-03T01:56:42.509Z",
  "server": {
   "online": true,
   "players": 2,
@@ -58,8 +58,8 @@
    {
     "label": "REDLINE Performance",
     "kind": "taller",
-    "open": false,
-    "count": 0
+    "open": true,
+    "count": 1
    },
    {
     "label": "LTD Grove Street",
