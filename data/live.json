@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-05T21:12:46.995Z",
+ "updatedAt": "2026-12-05T21:14:46.978Z",
  "server": {
   "online": true,
   "players": 3,
   "max": 8
  },
- "staffEnServicio": 1,
+ "staffEnServicio": 2,
  "discord": {
   "members": 17
  },
