@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-05T10:28:46.057Z",
+ "updatedAt": "2026-12-05T10:34:46.077Z",
  "server": {
   "online": true,
-  "players": 1,
+  "players": 0,
   "max": 8
  },
  "staffEnServicio": 0,
@@ -70,8 +70,8 @@
    {
     "label": "Cafe Day",
     "kind": "restaurante",
-    "open": true,
-    "count": 1
+    "open": false,
+    "count": 0
    },
    {
     "label": "Tequi-la-la",
