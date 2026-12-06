@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T04:47:10.201Z",
+ "updatedAt": "2026-12-06T04:49:10.204Z",
  "server": {
   "online": true,
   "players": 4,
@@ -18,17 +18,17 @@
    "status": "servicio"
   },
   {
-   "name": "𝐀𝐥𝐞𝐱𝐢𝐬✯",
-   "avatar": "https://cdn.discordapp.com/avatars/709381753902727171/266144665abdd11ec94df69eb22149e0.webp?size=128",
-   "rank": "Administrador",
-   "color": "#e74c3c",
-   "status": "voz"
-  },
-  {
    "name": "𓆩PELUSA𓆪",
    "avatar": "https://cdn.discordapp.com/avatars/553765619963658271/1be4677b33a73222c250038d29759265.webp?size=128",
    "rank": "Fundador",
    "color": "#00e5ff",
+   "status": "off"
+  },
+  {
+   "name": "𝐀𝐥𝐞𝐱𝐢𝐬✯",
+   "avatar": "https://cdn.discordapp.com/avatars/709381753902727171/266144665abdd11ec94df69eb22149e0.webp?size=128",
+   "rank": "Administrador",
+   "color": "#e74c3c",
    "status": "off"
   },
   {
