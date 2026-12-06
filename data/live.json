@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T03:37:10.173Z",
+ "updatedAt": "2026-12-06T03:43:10.179Z",
  "server": {
   "online": true,
   "players": 2,
@@ -53,7 +53,7 @@
     "label": "REDLINE Performance",
     "kind": "taller",
     "open": true,
-    "count": 1
+    "count": 2
    },
    {
     "label": "LTD Sandy",
@@ -88,8 +88,8 @@
    {
     "label": "Los Santos Custom",
     "kind": "taller",
-    "open": true,
-    "count": 1
+    "open": false,
+    "count": 0
    },
    {
     "label": "Pearl",
