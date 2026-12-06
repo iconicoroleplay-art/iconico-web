@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-06T04:17:10.198Z",
+ "updatedAt": "2026-12-06T04:19:10.202Z",
  "server": {
   "online": true,
-  "players": 4,
+  "players": 5,
   "max": 8
  },
- "staffEnServicio": 2,
+ "staffEnServicio": 3,
  "discord": {
   "members": 19
  },
@@ -13,6 +13,13 @@
   {
    "name": "BLANCOdeCOMBATE",
    "avatar": "https://cdn.discordapp.com/avatars/201547087236694016/6b237d1cb4227081c1232ee122867c93.webp?size=128",
+   "rank": "Administrador",
+   "color": "#e74c3c",
+   "status": "servicio"
+  },
+  {
+   "name": "Monoburro",
+   "avatar": "https://cdn.discordapp.com/avatars/515341010784616449/60d662f2417881c0b811a334931f2a3f.webp?size=128",
    "rank": "Administrador",
    "color": "#e74c3c",
    "status": "servicio"
@@ -32,13 +39,6 @@
    "status": "off"
   },
   {
-   "name": "Monoburro",
-   "avatar": "https://cdn.discordapp.com/avatars/515341010784616449/60d662f2417881c0b811a334931f2a3f.webp?size=128",
-   "rank": "Administrador",
-   "color": "#e74c3c",
-   "status": "off"
-  },
-  {
    "name": "axel",
    "avatar": "https://cdn.discordapp.com/avatars/693626786378022925/432814e86b19dd0513133762893fe2c1.webp?size=128",
    "rank": "Soporte",
@@ -53,7 +53,7 @@
     "label": "REDLINE Performance",
     "kind": "taller",
     "open": true,
-    "count": 1
+    "count": 2
    },
    {
     "label": "LTD Sandy",
