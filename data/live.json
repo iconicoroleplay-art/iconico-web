@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T03:31:10.178Z",
+ "updatedAt": "2026-12-06T03:33:10.162Z",
  "server": {
   "online": true,
   "players": 2,
@@ -7,7 +7,7 @@
  },
  "staffEnServicio": 0,
  "discord": {
-  "members": 17
+  "members": 18
  },
  "staff": [
   {
@@ -86,14 +86,14 @@
     "count": 0
    },
    {
-    "label": "Pearl",
-    "kind": "restaurante",
-    "open": false,
-    "count": 0
-   },
-   {
     "label": "Los Santos Custom",
     "kind": "taller",
+    "open": true,
+    "count": 1
+   },
+   {
+    "label": "Pearl",
+    "kind": "restaurante",
     "open": false,
     "count": 0
    },
