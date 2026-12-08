@@ -283,7 +283,7 @@ main, .footer, .nav { position: relative; z-index: 1; }
 .band p { margin: 0; color: var(--muted); }
 
 /* Comunidad */
-.socials { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.socials { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
 .social {
   display: flex; flex-direction: column; gap: 4px; padding: 28px 24px; border-radius: var(--radius); text-decoration: none;
   background: var(--card); border: 1px solid var(--line); transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
@@ -298,6 +298,7 @@ main, .footer, .nav { position: relative; z-index: 1; }
 .discord .s-ico { background: #5865f2; } .discord:hover { border-color: #5865f2; box-shadow: 0 24px 50px -24px #5865f2; }
 .instagram .s-ico { background: linear-gradient(45deg, #f9ce34, #ee2a7b, #6228d7); } .instagram:hover { border-color: #ee2a7b; box-shadow: 0 24px 50px -24px #ee2a7b; }
 .kick .s-ico { background: #0b0b0b; border: 1px solid var(--kick); } .kick .s-ico svg { fill: var(--kick); } .kick:hover { border-color: var(--kick); box-shadow: 0 24px 50px -24px var(--kick); }
+.tiktok .s-ico { background: #000; border: 1px solid rgba(255, 255, 255, 0.14); } .tiktok .s-ico svg { filter: drop-shadow(-1.5px -1px 0 #25f4ee) drop-shadow(1.5px 1px 0 #fe2c55); } .tiktok:hover { border-color: #fe2c55; box-shadow: 0 24px 50px -24px #fe2c55; }
 .kick.is-live span:last-child { color: var(--kick); font-weight: 700; }
 .kick-live { margin-bottom: 22px; border-radius: var(--radius); overflow: hidden; border: 1px solid rgba(83, 252, 24, 0.4); background: #070b07; }
 .kick-head { display: flex; align-items: center; gap: 12px; padding: 14px 18px; flex-wrap: wrap; }
@@ -353,6 +354,7 @@ main, .footer, .nav { position: relative; z-index: 1; }
   .steps::before { display: none; }
   .live-grid, .packages, .features { grid-template-columns: repeat(2, 1fr); }
   .live-grid { grid-template-columns: 1fr; }
+  .socials { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 760px) {
   .nav-links {
