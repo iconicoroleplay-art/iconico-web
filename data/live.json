@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T18:15:08.922Z",
+ "updatedAt": "2026-12-08T18:25:08.969Z",
  "server": {
   "online": true,
   "players": 3,
@@ -7,7 +7,7 @@
  },
  "staffEnServicio": 1,
  "discord": {
-  "members": 25
+  "members": 26
  },
  "staff": [
   {
