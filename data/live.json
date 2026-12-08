@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T03:59:07.983Z",
+ "updatedAt": "2026-12-08T04:01:07.936Z",
  "server": {
   "online": true,
   "players": 3,
@@ -203,8 +203,8 @@
  ],
  "kick": {
   "channel": "thepelusa",
-  "live": true,
-  "title": "LOS PIBES JUEGAN A CHEREAR... // PAYDAY 3 // como no robar un banco ... ache...",
+  "live": false,
+  "title": null,
   "viewers": 0
  }
 }
