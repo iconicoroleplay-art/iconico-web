@@ -9,6 +9,7 @@ window.ICONICO = {
     discord: 'https://discord.gg/ph3Hf2vQ7',
     instagram: 'https://www.instagram.com/iconicoroleplay/',
     kick: 'https://kick.com/thepelusa',
+    tiktok: 'https://www.tiktok.com/@iconico.roleplay',
     normas: 'https://iconico.gitbook.io/iconico-docs',
     tienda: 'https://iconico.tebex.store/',
   },
