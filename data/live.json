@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T02:47:09.241Z",
+ "updatedAt": "2026-12-09T02:51:09.237Z",
  "server": {
   "online": true,
   "players": 1,
@@ -52,8 +52,8 @@
    {
     "label": "REDLINE Performance",
     "kind": "taller",
-    "open": true,
-    "count": 1
+    "open": false,
+    "count": 0
    },
    {
     "label": "LTD Sandy",
