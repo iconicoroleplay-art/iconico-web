@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T23:25:10.559Z",
+ "updatedAt": "2026-12-09T23:31:10.530Z",
  "server": {
   "online": true,
   "players": 0,
@@ -40,7 +40,7 @@
   },
   {
    "name": "a",
-   "avatar": "https://cdn.discordapp.com/avatars/693626786378022925/ef4a2425df1da327c9c77b9ad62b55c8.webp?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/693626786378022925/ac08f1da9283a5f755462cce8f1ead3e.webp?size=128",
    "rank": "Soporte",
    "color": "#3b9dff",
    "status": "off"
