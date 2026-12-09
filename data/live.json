@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-08T23:53:09.596Z",
+ "updatedAt": "2026-12-09T00:01:09.137Z",
  "server": {
   "online": true,
-  "players": 1,
+  "players": 0,
   "max": 8
  },
  "staffEnServicio": 0,
@@ -201,5 +201,10 @@
    "members": 0
   }
  ],
- "kick": null
+ "kick": {
+  "channel": "thepelusa",
+  "live": false,
+  "title": null,
+  "viewers": 0
+ }
 }
