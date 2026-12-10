@@ -1,15 +1,22 @@
 {
- "updatedAt": "2026-12-10T02:13:10.676Z",
+ "updatedAt": "2026-12-10T02:15:10.675Z",
  "server": {
   "online": true,
   "players": 4,
   "max": 8
  },
- "staffEnServicio": 1,
+ "staffEnServicio": 2,
  "discord": {
   "members": 29
  },
  "staff": [
+  {
+   "name": "BLANCOdeCOMBATE",
+   "avatar": "https://cdn.discordapp.com/avatars/201547087236694016/6b237d1cb4227081c1232ee122867c93.webp?size=128",
+   "rank": "Administrador",
+   "color": "#e74c3c",
+   "status": "servicio"
+  },
   {
    "name": "Monoburro",
    "avatar": "https://cdn.discordapp.com/avatars/515341010784616449/60d662f2417881c0b811a334931f2a3f.webp?size=128",
@@ -27,13 +34,6 @@
   {
    "name": "𝐀𝐥𝐞𝐱𝐢𝐬✯",
    "avatar": "https://cdn.discordapp.com/avatars/709381753902727171/266144665abdd11ec94df69eb22149e0.webp?size=128",
-   "rank": "Administrador",
-   "color": "#e74c3c",
-   "status": "off"
-  },
-  {
-   "name": "BLANCOdeCOMBATE",
-   "avatar": "https://cdn.discordapp.com/avatars/201547087236694016/6b237d1cb4227081c1232ee122867c93.webp?size=128",
    "rank": "Administrador",
    "color": "#e74c3c",
    "status": "off"
