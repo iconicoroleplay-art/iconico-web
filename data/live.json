@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-13T22:47:00.984Z",
+ "updatedAt": "2026-12-13T22:51:01.007Z",
  "server": {
   "online": true,
-  "players": 2,
+  "players": 1,
   "max": 8
  },
  "staffEnServicio": 1,
@@ -22,7 +22,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/553765619963658271/1be4677b33a73222c250038d29759265.webp?size=128",
    "rank": "Fundador",
    "color": "#00e5ff",
-   "status": "voz"
+   "status": "off"
   },
   {
    "name": "𝐀𝐥𝐞𝐱𝐢𝐬✯",
