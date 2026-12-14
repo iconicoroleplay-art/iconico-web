@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T17:27:01.962Z",
+ "updatedAt": "2026-12-14T17:33:01.955Z",
  "server": {
   "online": true,
   "players": 0,
@@ -40,7 +40,7 @@
   },
   {
    "name": "Axeel",
-   "avatar": "https://cdn.discordapp.com/avatars/693626786378022925/b902765420f7d6dc095108ce87aad2a2.webp?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/693626786378022925/fa7db475c5548b61544573c3d9478812.webp?size=128",
    "rank": "Soporte",
    "color": "#3b9dff",
    "status": "off"
