@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-17T16:47:06.740Z",
+ "updatedAt": "2026-12-17T16:57:06.570Z",
  "server": {
   "online": true,
   "players": 1,
   "max": 8
  },
- "staffEnServicio": 0,
+ "staffEnServicio": 1,
  "discord": {
   "members": 35
  },
@@ -15,7 +15,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/515341010784616449/60d662f2417881c0b811a334931f2a3f.webp?size=128",
    "rank": "Administrador",
    "color": "#e74c3c",
-   "status": "off"
+   "status": "servicio"
   }
  ],
  "negocios": {
