@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-18T03:39:56.264Z",
+ "updatedAt": "2026-12-18T03:41:57.195Z",
  "server": {
-  "online": false,
+  "online": true,
   "players": 0,
-  "max": 0
+  "max": 8
  },
  "staffEnServicio": 0,
  "discord": {
@@ -47,7 +47,7 @@
   }
  ],
  "negocios": {
-  "reporting": false,
+  "reporting": true,
   "items": [
    {
     "label": "REDLINE Performance",
